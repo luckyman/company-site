@@ -92,3 +92,16 @@ footer{background:#0a1528;color:#a9b4c8;font-size:.82rem;padding:32px 0;text-ali
   .steps{grid-template-columns:1fr 1fr}
   .works article{grid-template-columns:1fr;gap:8px}
 }
+
+/* ログインページ */
+.auth-page{padding:72px 0 88px;min-height:60vh}
+.auth-page .wrap{max-width:480px}
+.auth-title{font-size:clamp(1.6rem,4vw,2.2rem);margin:8px 0 28px}
+.tabs{display:flex;gap:8px;margin-bottom:16px}
+.tabs button{flex:1;padding:10px;border:1px solid var(--line);border-radius:8px;background:var(--white);font:inherit;font-weight:700;color:var(--sub);cursor:pointer}
+.tabs button[aria-selected="true"]{background:var(--ink);border-color:var(--ink);color:var(--white)}
+.auth-box{background:var(--white);border:1px solid var(--line);border-radius:14px;padding:28px}
+.auth-box[hidden],#auth-forms[hidden]{display:none}
+.auth-box p{margin-bottom:16px}
+.result.error{color:#c0392b}
+.note-box{margin-top:20px;font-size:.82rem;color:var(--sub)}

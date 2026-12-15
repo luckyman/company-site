@@ -1,0 +1,79 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>ログイン｜スカイライン・テクノロジーズ</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header>
+  <div class="wrap bar">
+    <a href="index.html" class="logo">
+      <svg viewBox="0 0 32 32" aria-hidden="true">
+        <rect width="32" height="32" rx="8" fill="#10203a"/>
+        <path d="M5 25V17h6v-6h6v9h4V7h6v18z" fill="#fff"/>
+        <rect x="5" y="26" width="22" height="2" fill="#ff8a5b"/>
+      </svg>
+      スカイライン・テクノロジーズ
+    </a>
+    <button class="menu-btn" type="button" aria-expanded="false" aria-controls="nav">メニュー</button>
+    <nav id="nav">
+      <ul>
+        <li><a href="index.html#service">事業内容</a></li>
+        <li><a href="index.html#flow">進め方</a></li>
+        <li><a href="index.html#works">開発例</a></li>
+        <li><a href="index.html#company">会社概要</a></li>
+        <li><a href="index.html#contact">お問い合わせ</a></li>
+        <li><a href="login.html" class="auth-link">ログイン</a></li>
+      </ul>
+    </nav>
+  </div>
+</header>
+
+<main class="auth-page">
+  <div class="wrap">
+    <p class="eyebrow">LOGIN</p>
+    <h1 class="auth-title">ログイン</h1>
+
+    <div id="logged-in" class="auth-box" hidden>
+      <p><span id="user-name"></span> さんとしてログイン中です。</p>
+      <a class="btn btn-fill" href="index.html">トップページへ</a>
+    </div>
+
+    <div id="auth-forms">
+      <div class="tabs" role="tablist">
+        <button type="button" role="tab" id="tab-login" aria-selected="true">ログイン</button>
+        <button type="button" role="tab" id="tab-register" aria-selected="false">新規登録</button>
+      </div>
+
+      <form id="login-form" class="auth-box">
+        <label>メールアドレス<input type="email" name="email" required autocomplete="email"></label>
+        <label>パスワード<input type="password" name="password" required autocomplete="current-password"></label>
+        <button class="btn btn-fill" type="submit">ログインする</button>
+        <p class="result error" id="login-result" role="alert"></p>
+      </form>
+
+      <form id="register-form" class="auth-box" hidden>
+        <label>お名前<input type="text" name="name" required autocomplete="name"></label>
+        <label>メールアドレス<input type="email" name="email" required autocomplete="email"></label>
+        <label>パスワード（8文字以上）<input type="password" name="password" required minlength="8" autocomplete="new-password"></label>
+        <button class="btn btn-fill" type="submit">登録してログインする</button>
+        <p class="result error" id="register-result" role="alert"></p>
+      </form>
+    </div>
+
+    <p class="note-box">学習用のサンプルです。アカウント情報は、このブラウザの中にだけ保存されます。別のパソコンやブラウザでは使えません。実際のパスワードは入力しないでください。</p>
+  </div>
+</main>
+
+<footer>
+  <div class="wrap">このサイトは学習用に作った架空の会社のサンプルです。<br>&copy; 2026 Skyline Technologies (fictional)</div>
+</footer>
+
+<script src="auth.js"></script>
+<script src="script.js"></script>
+<script src="login.js"></script>
+</body>
+</html>
